@@ -80,7 +80,7 @@ flowchart LR
 Automatically refreshed daily from Git history. These are repository changes, not infrastructure checks. Dates use **America/Chicago**.
 
 <!-- activity:start -->
-**Last refreshed:** 2026-12-04 15:30 CST
+**Last refreshed:** 2026-12-05 15:19 CST
 
 **No new substantive commits in the last 24 hours.**
 
